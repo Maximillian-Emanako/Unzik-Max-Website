@@ -1,0 +1,226 @@
+[
+  {
+    "file": "images/about-campus.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/about-campus.webp",
+    "content_id": null,
+    "bytes": 249890
+  },
+  {
+    "file": "images/leader-registrar.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/leader-registrar.webp",
+    "content_id": null,
+    "bytes": 27200
+  },
+  {
+    "file": "images/leader-dvc-admin.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/leader-dvc-admin.webp",
+    "content_id": null,
+    "bytes": 57126
+  },
+  {
+    "file": "images/leader-dvc-acad.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/leader-dvc-acad.webp",
+    "content_id": null,
+    "bytes": 57516
+  },
+  {
+    "file": "images/leader-vc.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/leader-vc.webp",
+    "content_id": null,
+    "bytes": 57780
+  },
+  {
+    "file": "images/admin-office.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/admin-office.webp",
+    "content_id": null,
+    "bytes": 108090
+  },
+  {
+    "file": "images/admin-entrance.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/admin-entrance.webp",
+    "content_id": null,
+    "bytes": 115828
+  },
+  {
+    "file": "images/faculty_physicalsciences.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_physicalsciences.webp",
+    "content_id": null,
+    "bytes": 106070
+  },
+  {
+    "file": "images/faculty_management.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_management.webp",
+    "content_id": null,
+    "bytes": 66784
+  },
+  {
+    "file": "images/faculty_law.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_law.webp",
+    "content_id": null,
+    "bytes": 90226
+  },
+  {
+    "file": "images/faculty_healthsciences.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_healthsciences.webp",
+    "content_id": null,
+    "bytes": 88726
+  },
+  {
+    "file": "images/faculty_engineering.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_engineering.webp",
+    "content_id": null,
+    "bytes": 144252
+  },
+  {
+    "file": "images/faculty_arts.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/faculties/faculty_arts.webp",
+    "content_id": null,
+    "bytes": 125388
+  },
+  {
+    "file": "images/campus-tile-sports.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-sports.webp",
+    "content_id": null,
+    "bytes": 276412
+  },
+  {
+    "file": "images/campus-tile-residences.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-residences.webp",
+    "content_id": null,
+    "bytes": 219760
+  },
+  {
+    "file": "images/campus-tile-library.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-library.webp",
+    "content_id": null,
+    "bytes": 132438
+  },
+  {
+    "file": "images/campus-tile-science.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-science.webp",
+    "content_id": null,
+    "bytes": 161178
+  },
+  {
+    "file": "images/campus-tile-medical.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-medical.webp",
+    "content_id": null,
+    "bytes": 238834
+  },
+  {
+    "file": "images/campus-tile-arts.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/campus-tile-arts.webp",
+    "content_id": null,
+    "bytes": 403986
+  },
+  {
+    "file": "images/chinese-studies-students.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/chinese-studies-students.webp",
+    "content_id": null,
+    "bytes": 160832
+  },
+  {
+    "file": "images/confucius-institute.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/confucius-institute.webp",
+    "content_id": null,
+    "bytes": 331954
+  },
+  {
+    "file": "images/img-20261203-wa0706-23139581-lg.webp",
+    "content_type": "image/webp",
+    "content_location": "https://media.unizik.edu.ng/2026/12/img-20261203-wa0706-23139581-lg.webp",
+    "content_id": null,
+    "bytes": 73562
+  },
+  {
+    "file": "images/logo.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/logo.webp",
+    "content_id": null,
+    "bytes": 46290
+  },
+  {
+    "file": "images/hero-bg.webp",
+    "content_type": "image/webp",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/images/home/hero-bg.webp",
+    "content_id": null,
+    "bytes": 379242
+  },
+  {
+    "file": "resources/homepage.min.css",
+    "content_type": "text/css",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/css/homepage.min.css",
+    "content_id": null,
+    "bytes": 54888
+  },
+  {
+    "file": "resources/components.min.css",
+    "content_type": "text/css",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/css/components.min.css",
+    "content_id": null,
+    "bytes": 11193
+  },
+  {
+    "file": "resources/global.min.css",
+    "content_type": "text/css",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/css/global.min.css",
+    "content_id": null,
+    "bytes": 7516
+  },
+  {
+    "file": "resources/variables.min.css",
+    "content_type": "text/css",
+    "content_location": "https://cdn.jsdelivr.net/gh/unizik/website-assets@main/v1/assets/css/variables.min.css",
+    "content_id": null,
+    "bytes": 1548
+  },
+  {
+    "file": "resources/css-73b2814a-e944-47fe-b574-cf37ec5b4b49_mhtml.blink",
+    "content_type": "text/css",
+    "content_location": "cid:css-73b2814a-e944-47fe-b574-cf37ec5b4b49@mhtml.blink",
+    "content_id": null,
+    "bytes": 665
+  },
+  {
+    "file": "resources/css-54ba541e-319f-49a8-a4cb-9d9ff36771e9_mhtml.blink",
+    "content_type": "text/css",
+    "content_location": "cid:css-54ba541e-319f-49a8-a4cb-9d9ff36771e9@mhtml.blink",
+    "content_id": null,
+    "bytes": 19
+  },
+  {
+    "file": "resources/css-816fb75b-78ec-4972-8c3e-0305243a96a6_mhtml.blink",
+    "content_type": "text/css",
+    "content_location": "cid:css-816fb75b-78ec-4972-8c3e-0305243a96a6@mhtml.blink",
+    "content_id": null,
+    "bytes": 5253
+  },
+  {
+    "file": "resources/resource_33.html",
+    "content_type": "text/html",
+    "content_location": null,
+    "content_id": "<frame-1C4262090DFDC07164C9523D942CDD9A@mhtml.blink>",
+    "bytes": 106
+  }
+]
